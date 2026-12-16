@@ -1,0 +1,21 @@
+  -- CLEANING AND LOADING THE CRM PRODUCT INFORAMTION 
+  -- TABLE NAME : crm_cust_info 
+  -- Checking DUPICATES IDS AND NULL IDS
+SELECT   
+cst_id ,
+	Count(*) 
+  FROM Bronze.crm_cust_info
+   GROUP  BY cst_id 
+   
+  HAVING   count(*)   >1 OR cst_id IS NULL
+
+  -- checking unwanted spaces are there in my table using TRIM 
+  -- this query is applable to all the column to check  the spaces 
+ SELECT 
+ --cst_firstname  
+ TRIM(cst_firstname)AS cst_firstname,
+ TRIM (cst_lastname)AS cst_lastname,
+ CASE WHEN 
+ FROM Bronze.crm_cust_info
+   WHERE cst_firstname ! = TRIM(cst_firstname)
+-- if the original value is not equal to the same value after trimming it means there are spaces !
