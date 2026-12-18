@@ -1,5 +1,5 @@
   -- CLEANING AND LOADING THE CRM PRODUCT INFORAMTION 
-  -- TABLE NAME : crm_cust_info ..
+  -- TABLE NAME : crm_cust_info .
   -- Checking DUPICATES IDS AND NULL IDS
 SELECT   
 cst_id ,
